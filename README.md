@@ -17,6 +17,8 @@
 [**PyPI**](https://pypi.org/project/fastcircuit/) |
 [**Changelog**](https://github.com/pdd23001/fastcircuit/blob/main/CHANGELOG.md)
 
+This project is a member of the [Qiskit Ecosystem](https://qiskit.github.io/ecosystem/).
+
 </div>
 
 <p align="center">
