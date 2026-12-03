@@ -1,5 +1,7 @@
 # Contributor Covenant Code of Conduct
 
+fastcircuit is a member of the [Qiskit Ecosystem](https://qiskit.github.io/ecosystem/), and its maintainers adhere to the [Qiskit Code of Conduct](https://quantum.cloud.ibm.com/docs/guides/code-of-conduct). The code of conduct below also applies to everyone taking part in this project.
+
 ## Our Pledge
 
 We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
