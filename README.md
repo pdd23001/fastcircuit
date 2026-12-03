@@ -5,7 +5,7 @@
 # fastcircuit
 
 [![Release](https://img.shields.io/pypi/v/fastcircuit?label=Release&cacheSeconds=3600)](https://pypi.org/project/fastcircuit/)
-[![Python](https://img.shields.io/pypi/pyversions/fastcircuit?label=Python&logo=python&cacheSeconds=3600)](https://pypi.org/project/fastcircuit/)
+[![Python](https://img.shields.io/badge/Python-3.11--3.14-blue?logo=python)](https://pypi.org/project/fastcircuit/)
 [![Qiskit](https://img.shields.io/badge/Qiskit-2.6-6133BD?logo=Qiskit)](https://github.com/Qiskit/qiskit)
 [![Qiskit Ecosystem](https://qisk.it/e-cb1060cc)](https://qisk.it/e)
 ![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS-informational)
